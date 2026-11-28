@@ -51663,5 +51663,2878 @@
       "phraseCount": 0
     },
     "enriched": true
+  },
+  "v9:magnitude": {
+    "id": "magnitude",
+    "day": 14,
+    "word": "magnitude",
+    "phonetic": "/ˈmæɡnətud/",
+    "part": "",
+    "meaning": "n. (地) 震级；重大",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "magnificent",
+        "宏伟的，壮丽的"
+      ],
+      [
+        "magnified",
+        "放大的"
+      ]
+    ],
+    "phrases": [
+      "order of magnitude",
+      "earthquake magnitude",
+      "absolute magnitude",
+      "signal magnitude"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "order of magnitude",
+        "meaning": "数量级",
+        "example": "America and Russia do not face a problem of the same order of magnitude as Japan.",
+        "translation": "美俄两国没有面临与日本同样的重要级别的问题。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "earthquake magnitude",
+        "meaning": "地震震级，地震等级；地震规模",
+        "example": "What are the earthquake magnitude classes?",
+        "translation": "地震震级如何划分？",
+        "source": ""
+      },
+      {
+        "phrase": "absolute magnitude",
+        "meaning": "绝对星等；绝对量级",
+        "example": "The hertzsprung - russell diagram serves this purpose . it is a plot of absolute magnitude against surface temperature i . e . , spectral type of stars.",
+        "translation": "简单来说，赫罗图把大量恒星的绝对星等和表面温度或谱型关系以图表方式显示出来。",
+        "source": ""
+      },
+      {
+        "phrase": "signal magnitude",
+        "meaning": "信号幅度",
+        "example": "With the increment of tool wear, the signal magnitude increases and the vibration energy increases correspondingly.",
+        "translation": "随着刀具磨损的增加，振动信号的振幅增大，振动能量亦相应增加。",
+        "source": ""
+      }
+    ],
+    "example": "America and Russia do not face a problem of the same order of magnitude as Japan.",
+    "exampleTranslation": "美俄两国没有面临与日本同样的重要级别的问题。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:volcanic": {
+    "id": "volcanic",
+    "day": 14,
+    "word": "volcanic",
+    "phonetic": "/vɑˈlkænɪk/",
+    "part": "",
+    "meaning": "eruption  火山喷发",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "volcano",
+        "火山"
+      ]
+    ],
+    "phrases": [
+      "volcanic rock",
+      "volcanic eruption",
+      "volcanic activity",
+      "volcanic ash"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "volcanic rock",
+        "meaning": "火山岩；火成岩；火山碎屑岩",
+        "example": "It's built on volcanic rock and ash.",
+        "translation": "该城建立在火成岩与火山灰上。",
+        "source": ""
+      },
+      {
+        "phrase": "volcanic eruption",
+        "meaning": "火山喷发",
+        "example": "Over 200 people have been killed by volcanic eruptions.",
+        "translation": "已有两百多人死于火山喷发。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "volcanic activity",
+        "meaning": "火山活动；火山活动性",
+        "example": "How can volcanic activity occur so far from a plate boundary?",
+        "translation": "火山活动是如何在离板块边界那么远的地方发生的呢？",
+        "source": ""
+      },
+      {
+        "phrase": "volcanic ash",
+        "meaning": "火山灰",
+        "example": "A cloud of volcanic ash is spreading across wide areas of the Philippines.",
+        "translation": "一大片火山灰正在向菲律宾的大块区域扩散。",
+        "source": "《柯林斯英汉双解大词典》"
+      }
+    ],
+    "example": "It's built on volcanic rock and ash.",
+    "exampleTranslation": "该城建立在火成岩与火山灰上。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:landslide": {
+    "id": "landslide",
+    "day": 14,
+    "word": "landslide",
+    "phonetic": "/ˈlændslaɪd/",
+    "part": "",
+    "meaning": "n.  (山地或悬崖的) 崩塌；滑坡",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "landslides",
+        "山崩"
+      ]
+    ],
+    "phrases": [
+      "landslide victory",
+      "landslide control"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "landslide victory",
+        "meaning": "以绝对优势取得胜利",
+        "example": "The National League for Democracy pulled off a landslide victory.",
+        "translation": "国家民主联盟取得了压倒性优势的胜利。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "landslide control",
+        "meaning": "滑坡控制；滑坡防治",
+        "example": "As an effective measure in landslide treatment in engineering, anti-slide pile plays a significant role in world landslide control.",
+        "translation": "抗滑桩作为治理滑坡的有效工程措施，在世界各国滑坡治理中占有重要的地位。",
+        "source": ""
+      }
+    ],
+    "example": "The National League for Democracy pulled off a landslide victory.",
+    "exampleTranslation": "国家民主联盟取得了压倒性优势的胜利。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 2,
+      "phraseCount": 2
+    },
+    "enriched": true
+  },
+  "v9:flood": {
+    "id": "flood",
+    "day": 14,
+    "word": "flood",
+    "phonetic": "/ˈflʌd/",
+    "part": "",
+    "meaning": "n. 洪水；大量 vi. 淹没；大量涌入 vt. 使灌满水；淹没",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "flooding",
+        "泛滥；产后出血"
+      ]
+    ],
+    "phrases": [
+      "in flood",
+      "flood control",
+      "flood in",
+      "flood season"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "in flood",
+        "meaning": "在泛滥",
+        "example": "When the Nile is in flood, it deposits a layer of mud on the fields.",
+        "translation": "尼罗河泛滥时，在田野上沉积下一层泥。",
+        "source": "《新英汉大辞典》"
+      },
+      {
+        "phrase": "flood control",
+        "meaning": "防洪；洪水控制",
+        "example": "Hydroelectric power and flood control and irrigation are possible without building monster dams.",
+        "translation": "水力发电、防洪和灌溉都不需要建造大型水坝。",
+        "source": ""
+      },
+      {
+        "phrase": "flood in",
+        "meaning": "涌入，大量地涌到",
+        "example": "Before the dam was built, Campbell River used to flood in the spring.",
+        "translation": "大坝建好之前，坎贝尔河常在春季发大水。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "flood season",
+        "meaning": "汛期，洪水期；洪水季节",
+        "example": "The flood victims have received both sympathy and assistance from the international community during the flood season.",
+        "translation": "在汛期期间，受灾人民受到了国际社会的同情和支持。",
+        "source": ""
+      }
+    ],
+    "example": "When the Nile is in flood, it deposits a layer of mud on the fields.",
+    "exampleTranslation": "尼罗河泛滥时，在田野上沉积下一层泥。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:drought": {
+    "id": "drought",
+    "day": 14,
+    "word": "drought",
+    "phonetic": "/ˈdraʊt/",
+    "part": "",
+    "meaning": "n. 旱灾；久旱",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "dry",
+        "干的；口渴的；枯燥无味的；禁酒的"
+      ],
+      [
+        "dryish",
+        "稍干的；略近干涩的"
+      ],
+      [
+        "dryly",
+        "干燥地；冷淡地；枯燥无味地"
+      ],
+      [
+        "dryer",
+        "烘干机；[助剂] 干燥剂"
+      ],
+      [
+        "dryness",
+        "干燥；冷淡；干燥无味"
+      ]
+    ],
+    "phrases": [
+      "drought resistance",
+      "drought relief",
+      "drought control"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "drought resistance",
+        "meaning": "耐旱性，抗旱性",
+        "example": "The paper mainly described Anti-transpirant traits in drought resistance and water-saving technology.",
+        "translation": "本文主要对化学抗旱节水技术中的抑制蒸腾剂的概况进行阐述。",
+        "source": ""
+      },
+      {
+        "phrase": "drought relief",
+        "meaning": "干旱救灾",
+        "example": "More than 230, 000 people — mostly in rural areas of Jiangxi Province — are bearing the brunt of the water shortage, the provincial flood control and drought relief headquarters said Tuesday.",
+        "translation": "周二，省防汛抗旱指挥部说，江西省大部分农村地区有超过23万人，正面临水资源严重短缺的危机。",
+        "source": ""
+      },
+      {
+        "phrase": "drought control",
+        "meaning": "抗旱；防旱",
+        "example": "",
+        "translation": "",
+        "source": ""
+      }
+    ],
+    "example": "The paper mainly described Anti-transpirant traits in drought resistance and water-saving technology.",
+    "exampleTranslation": "本文主要对化学抗旱节水技术中的抑制蒸腾剂的概况进行阐述。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 2,
+      "phraseCount": 3
+    },
+    "enriched": true
+  },
+  "v9:disaster": {
+    "id": "disaster",
+    "day": 14,
+    "word": "disaster",
+    "phonetic": "/dɪˈzæstər/",
+    "part": "",
+    "meaning": "n. 灾难；灾害",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "asteroid",
+        "星状的"
+      ]
+    ],
+    "phrases": [
+      "natural disaster",
+      "disaster relief",
+      "disaster prevention",
+      "disaster area"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "natural disaster",
+        "meaning": "自然灾难，自然灾害",
+        "example": "Japanese people have shown great civility amid this massive natural disaster and there have been no instances of looting.",
+        "translation": "在这次巨大的自然灾难中， 日本人民表现出了极好的社会公德，没有发生任何抢劫事件。",
+        "source": ""
+      },
+      {
+        "phrase": "disaster relief",
+        "meaning": "赈灾；灾难援助",
+        "example": "To avoid delays, she wanted the disaster relief legislation to be kept free of extraneous matters.",
+        "translation": "为避免延误，她希望无关紧要的事不被掺杂进灾害救济立法程序中。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "disaster prevention",
+        "meaning": "防灾",
+        "example": "The findings show a critical need to invest in disaster prevention.",
+        "translation": "研究结果表明，迫切需要对灾害预防进行投资。",
+        "source": ""
+      },
+      {
+        "phrase": "disaster area",
+        "meaning": "灾区",
+        "example": "The region has been declared a disaster area.",
+        "translation": "此区域已被宣布为灾区。",
+        "source": "《柯林斯英汉双解大词典》"
+      }
+    ],
+    "example": "Japanese people have shown great civility amid this massive natural disaster and there have been no instances of looting.",
+    "exampleTranslation": "在这次巨大的自然灾难中， 日本人民表现出了极好的社会公德，没有发生任何抢劫事件。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:tsunami": {
+    "id": "tsunami",
+    "day": 14,
+    "word": "tsunami",
+    "phonetic": "/tsuˈnɑmi/",
+    "part": "",
+    "meaning": "n. 海啸",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "tsunamic",
+        "海啸性"
+      ],
+      [
+        "tsunamis",
+        "海啸"
+      ],
+      [
+        "tsunamigenic",
+        "引发海啸的"
+      ]
+    ],
+    "phrases": [
+      "financial tsunami",
+      "tsunami warning system"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "financial tsunami",
+        "meaning": "金融海啸；金融风暴",
+        "example": "Ever since the financial tsunami swept all before it in September 2008, many people have saved furiously.",
+        "translation": "自2008年9月金融海啸将一切席卷一空以来，很多人都在疯狂地攒钱。",
+        "source": ""
+      },
+      {
+        "phrase": "tsunami warning system",
+        "meaning": "地震海啸警报系统",
+        "example": "As soon as [the 2004] tsunami happened and people saw the devastation, Congress authorized money for improving the tsunami warning system.",
+        "translation": "2004年的东南亚海啸让所有人都见识到了它的破坏性，于是国会拨款对海啸预警系统实施改进。",
+        "source": ""
+      }
+    ],
+    "example": "Ever since the financial tsunami swept all before it in September 2008, many people have saved furiously.",
+    "exampleTranslation": "自2008年9月金融海啸将一切席卷一空以来，很多人都在疯狂地攒钱。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 2,
+      "phraseCount": 2
+    },
+    "enriched": true
+  },
+  "v9:tornado": {
+    "id": "tornado",
+    "day": 14,
+    "word": "tornado",
+    "phonetic": "/tɔˈrneɪdoʊ/",
+    "part": "",
+    "meaning": "n. 龙卷风；旋风",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "tornados",
+        "龙卷风"
+      ],
+      [
+        "tornadogenesis",
+        "龙卷风生成"
+      ],
+      [
+        "tornadoes",
+        "龙卷风"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:damage": {
+    "id": "damage",
+    "day": 14,
+    "word": "damage",
+    "phonetic": "/ˈdæmədʒ/",
+    "part": "",
+    "meaning": "vt. 损害；破坏 n. 损坏；损失",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "damaged",
+        "被损坏的"
+      ]
+    ],
+    "phrases": [
+      "serious damage",
+      "brain damage",
+      "formation damage",
+      "fatigue damage"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "serious damage",
+        "meaning": "严重损害；严重损坏",
+        "example": "This could cause serious damage to the country's economy.",
+        "translation": "这可能对国家的经济造成严重破坏。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "brain damage",
+        "meaning": "脑损伤",
+        "example": "There is a small risk of brain damage from the procedure.",
+        "translation": "存在该手术导致脑损伤的小风险。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "formation damage",
+        "meaning": "地层损害，油层损害；生产层损坏",
+        "example": "Underbalanced drilling technology can increase ROP and decrease formation damage, so it is increasingly used worldwide.",
+        "translation": "欠平衡钻井技术可以降低地层损害、提高机械钻速，所以在世界范围内被逐渐采用。",
+        "source": ""
+      },
+      {
+        "phrase": "fatigue damage",
+        "meaning": "疲劳损伤；疲劳损坏",
+        "example": "So, it is the new method of researching welded structure fatigue damage process.",
+        "translation": "因此，它是一种研究焊接结构疲劳损伤过程的新途径。",
+        "source": ""
+      }
+    ],
+    "example": "This could cause serious damage to the country's economy.",
+    "exampleTranslation": "这可能对国家的经济造成严重破坏。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:shelter": {
+    "id": "shelter",
+    "day": 14,
+    "word": "shelter",
+    "phonetic": "/ˈʃeltər/",
+    "part": "",
+    "meaning": "n. 避难处；居所；庇护 vt. 保护；掩蔽 vi. 躲避 (风雨或危险)",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "sheltered",
+        "受保护的；掩蔽的；免税的；为弱者提供方便的"
+      ]
+    ],
+    "phrases": [
+      "shelter oneself",
+      "shelter from",
+      "take shelter",
+      "temporary shelter"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "shelter oneself",
+        "meaning": "◎为自己辩解；给自己找借口",
+        "example": "",
+        "translation": "",
+        "source": ""
+      },
+      {
+        "phrase": "shelter from",
+        "meaning": "保护某人不受打击",
+        "example": "You'd most likely spend the day trying to find something to eat and somewhere to shelter from the freezing cold.",
+        "translation": "你很可能一整天都在寻找吃的东西和可躲避严寒的地方。",
+        "source": ""
+      },
+      {
+        "phrase": "take shelter",
+        "meaning": "寻求庇护；避难",
+        "example": "Looking around, I was sad to find that there was no place to take shelter from the rain.",
+        "translation": "环顾四周，我难过地发现没有地方可以避雨。",
+        "source": ""
+      },
+      {
+        "phrase": "temporary shelter",
+        "meaning": "临时避难所；临时收容中心；临时安置所；临时庇护站",
+        "example": "I think it would be better to donate money to a temporary shelter for the homeless.",
+        "translation": "我觉得把钱捐给无家可归者的临时收容所更好。",
+        "source": ""
+      }
+    ],
+    "example": "You'd most likely spend the day trying to find something to eat and somewhere to shelter from the freezing cold.",
+    "exampleTranslation": "你很可能一整天都在寻找吃的东西和可躲避严寒的地方。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 3,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:crack": {
+    "id": "crack",
+    "day": 14,
+    "word": "crack",
+    "phonetic": "/ˈkræk/",
+    "part": "",
+    "meaning": "n. 裂纹；裂缝 vi. & vt. (使) 破裂",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "cracked",
+        "破裂的；声音嘶哑的；精神失常的"
+      ],
+      [
+        "cracking",
+        "重大的；敏捷的；出色的"
+      ],
+      [
+        "cracker",
+        "爆竹；饼干；胡桃钳；解密高手"
+      ],
+      [
+        "crackling",
+        "猪油渣；脆皮；连续的爆裂声"
+      ]
+    ],
+    "phrases": [
+      "fatigue crack",
+      "crack down",
+      "crack propagation",
+      "crack down on"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "fatigue crack",
+        "meaning": "疲劳裂纹",
+        "example": "The deformation testing in stress concentration area before fatigue crack propagation plays a crucial role for understanding the fatigue properties of materials.",
+        "translation": "疲劳裂纹扩展前应力集中区域变形场的测试对材料疲劳性能的研究起到至关重要的作用。",
+        "source": ""
+      },
+      {
+        "phrase": "crack down",
+        "meaning": "镇压；取缔；劈啪击下",
+        "example": "They had pushed the agency to designate the bird as \"endangered,\" a status that gives federal officials greater regulatory power to crack down on threats.",
+        "translation": "他们敦促该机构将这种鸟列为“濒危”，这个地位可以赋予联邦官员更大的监管权力来打击对鸟的威胁。",
+        "source": ""
+      },
+      {
+        "phrase": "crack propagation",
+        "meaning": "裂纹扩展",
+        "example": "The results show that the method is simple and convenient, and can be used for measuring the crack propagation speed at high loading rate.",
+        "translation": "结果表明本文建立的方法简便易行，可用于高加载速率下裂纹扩展速度的测定。",
+        "source": ""
+      },
+      {
+        "phrase": "crack down on",
+        "meaning": "镇压；制裁",
+        "example": "They had pushed the agency to designate the bird as \"endangered,\" a status that gives federal officials greater regulatory power to crack down on threats.",
+        "translation": "他们敦促该机构将这种鸟列为“濒危”，这个地位可以赋予联邦官员更大的监管权力来打击对鸟的威胁。",
+        "source": ""
+      }
+    ],
+    "example": "The deformation testing in stress concentration area before fatigue crack propagation plays a crucial role for understanding the fatigue properties of materials.",
+    "exampleTranslation": "疲劳裂纹扩展前应力集中区域变形场的测试对材料疲劳性能的研究起到至关重要的作用。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:in": {
+    "id": "in",
+    "day": 14,
+    "word": "in",
+    "phonetic": "/ɪn/",
+    "part": "",
+    "meaning": "ruins 严重受损；破败不堪",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "inner",
+        "内部的；内心的；精神的"
+      ],
+      [
+        "inward",
+        "向内的；内部的；精神的；本质上的；熟悉的"
+      ],
+      [
+        "innermost",
+        "内心的；最里面的，最深处的；秘密的"
+      ],
+      [
+        "inmost",
+        "心底的，内心深处的；最深的"
+      ],
+      [
+        "inwardly",
+        "向内地；思想上；在内部"
+      ]
+    ],
+    "phrases": [
+      "in on",
+      "in between",
+      "in a big way",
+      "in so far as"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "in on",
+        "meaning": "参与，参加",
+        "example": "I'd like to be in on the plan.",
+        "translation": "我很想参与这项计划。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "in between",
+        "meaning": "在中间",
+        "example": "You can take breaks in between.",
+        "translation": "你可以在两件事之间休息。",
+        "source": ""
+      },
+      {
+        "phrase": "in a big way",
+        "meaning": "大规模地，彻底地",
+        "example": "He's into surfing in a big way.",
+        "translation": "他迷上了冲浪运动。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "in so far as",
+        "meaning": "至于",
+        "example": "That's the truth, in so far as I know it.",
+        "translation": "就我所知，那是真实情况。",
+        "source": "《牛津词典》"
+      }
+    ],
+    "example": "I'd like to be in on the plan.",
+    "exampleTranslation": "我很想参与这项计划。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:shock": {
+    "id": "shock",
+    "day": 14,
+    "word": "shock",
+    "phonetic": "/ˈʃɑk/",
+    "part": "",
+    "meaning": "n. 震惊；令人震惊的事；休克 vt. (使) 震惊",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "shocked",
+        "震惊的；震撼的"
+      ],
+      [
+        "shocking",
+        "令人震惊的；可怕的，令人厌恶的；糟糕的"
+      ],
+      [
+        "shocker",
+        "令人震惊的人或事物；耸人听闻的故事或小说"
+      ]
+    ],
+    "phrases": [
+      "thermal shock",
+      "shock absorber",
+      "shock resistance",
+      "electric shock"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "thermal shock",
+        "meaning": "温度急增，热冲击",
+        "example": "In addition, yawning when it is extremely cold may be maladaptive, as this may send unusually cold air to the brain, which may produce a thermal shock.",
+        "translation": "另外，在极度寒冷的时候打呵欠也许不大合适，因为这时通常会将冷空气送到大脑，从而使大脑发生热冲击。",
+        "source": ""
+      },
+      {
+        "phrase": "shock absorber",
+        "meaning": "减震器，缓冲器",
+        "example": "Cooling inflation anxiety has helped push Treasury bond yields lower — typically another shock absorber in a downturn.",
+        "translation": "对通胀担忧的减轻推动了美国国债收益率的下降，这通常是经济低迷时期的另一个减震器。",
+        "source": ""
+      },
+      {
+        "phrase": "shock resistance",
+        "meaning": "耐冲击性；耐震强度；耐冲辉；冲昏力",
+        "example": "The computer itself featured groundbreaking advancements in energy efficiency, shock resistance, and connectivity.",
+        "translation": "这些电脑本身拥有节能、抗震以及可联网等突破性的改进。",
+        "source": ""
+      },
+      {
+        "phrase": "electric shock",
+        "meaning": "触电；电击；电休克",
+        "example": "If you touch a live wire, you will get an electric shock.",
+        "translation": "如果触动电线，你会触电的。",
+        "source": ""
+      }
+    ],
+    "example": "In addition, yawning when it is extremely cold may be maladaptive, as this may send unusually cold air to the brain, which may produce a thermal shock.",
+    "exampleTranslation": "另外，在极度寒冷的时候打呵欠也许不大合适，因为这时通常会将冷空气送到大脑，从而使大脑发生热冲击。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:helicopter": {
+    "id": "helicopter",
+    "day": 14,
+    "word": "helicopter",
+    "phonetic": "/ˈhelɪkɑptər/",
+    "part": "",
+    "meaning": "n. 直升机",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "helicopters",
+        "4-6架直升机"
+      ],
+      [
+        "helicoptering",
+        "直升机式育儿"
+      ],
+      [
+        "helicoptered",
+        "用直升机运送"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "Man is descended from the helicopter.",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:electricity": {
+    "id": "electricity",
+    "day": 14,
+    "word": "electricity",
+    "phonetic": "/ɪleˈktrɪsəti/",
+    "part": "",
+    "meaning": "n. 电；电能",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "electric",
+        "电的；电动的；发电的；导电的；令人震惊的"
+      ],
+      [
+        "electrical",
+        "有关电的；电气科学的"
+      ],
+      [
+        "electrically",
+        "电力地；有关电地"
+      ]
+    ],
+    "phrases": [
+      "static electricity",
+      "generate electricity",
+      "electricity supply",
+      "electricity generation"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "static electricity",
+        "meaning": "n. 静电；静位觉",
+        "example": "In Boston in the winter, this experiment worked very well because we were always in an environment full of static electricity.",
+        "translation": "在冬天的波士顿，这个实验进行的非常好，因为我们一直处于充满静电的环境中。",
+        "source": ""
+      },
+      {
+        "phrase": "generate electricity",
+        "meaning": "发电",
+        "example": "Eighteen countries now generate electricity using geothermal heat.",
+        "translation": "现在有18个国家使用地热发电。",
+        "source": ""
+      },
+      {
+        "phrase": "electricity supply",
+        "meaning": "供电；电力供应",
+        "example": "The electricity supply here is quite erratic.",
+        "translation": "这里的电力供应相当不稳定。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "electricity generation",
+        "meaning": "发电",
+        "example": "The Public Utility Regulatory Policies Act of 1978 encouraged more electricity generation by allowing institutions to sell surplus power to utilities.",
+        "translation": "1978年《公用事业监管政策法》通过允许机构向公用事业公司出售剩余电力来鼓励更多的发电。",
+        "source": ""
+      }
+    ],
+    "example": "In Boston in the winter, this experiment worked very well because we were always in an environment full of static electricity.",
+    "exampleTranslation": "在冬天的波士顿，这个实验进行的非常好，因为我们一直处于充满静电的环境中。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:revival": {
+    "id": "revival",
+    "day": 14,
+    "word": "revival",
+    "phonetic": "/rɪˈvaɪvəl/",
+    "part": "",
+    "meaning": "n. 振兴；复苏",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "revived",
+        "复活的，再生的"
+      ],
+      [
+        "revive",
+        "复兴；复活；苏醒；恢复精神"
+      ]
+    ],
+    "phrases": [
+      "revival of learning"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "revival of learning",
+        "meaning": "n. 文艺复兴（Revival of Letters或Revival of Literature）",
+        "example": "In the Renaissance, such leaders of the revival of learning as Montaigne and Erasmus made lists of the books they read.",
+        "translation": "文艺复兴时期，领导文艺复兴运动的学者，如法国的蒙田和荷兰的伊拉兹马斯都曾把他们读过的书籍编制目录。",
+        "source": ""
+      }
+    ],
+    "example": "In the Renaissance, such leaders of the revival of learning as Montaigne and Erasmus made lists of the books they read.",
+    "exampleTranslation": "文艺复兴时期，领导文艺复兴运动的学者，如法国的蒙田和荷兰的伊拉兹马斯都曾把他们读过的书籍编制目录。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 1,
+      "phraseCount": 1
+    },
+    "enriched": true
+  },
+  "v9:evacuate": {
+    "id": "evacuate",
+    "day": 14,
+    "word": "evacuate",
+    "phonetic": "/ɪˈvækjəeɪt/",
+    "part": "",
+    "meaning": "vt. 疏散；撤出 vi. 撤离",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "evacuee",
+        "被疏散者；撤离者"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "We must evacuate.",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:as": {
+    "id": "as",
+    "day": 14,
+    "word": "as",
+    "phonetic": "/ˈæz/",
+    "part": "",
+    "meaning": "if 似乎；好像；仿佛",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "ascertain",
+        "查明 ,判明"
+      ],
+      [
+        "aspect",
+        "体 (tǐ)"
+      ],
+      [
+        "assert",
+        "ɏһ¼¶"
+      ],
+      [
+        "astute",
+        "机敏级"
+      ],
+      [
+        "ases",
+        "规则词形"
+      ]
+    ],
+    "phrases": [
+      "as well",
+      "as well as",
+      "as one",
+      "as soon"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "as well",
+        "meaning": "也；同样地；还不如",
+        "example": "We are classmates as well as friends.",
+        "translation": "我们不仅是同学，也是朋友。",
+        "source": ""
+      },
+      {
+        "phrase": "as well as",
+        "meaning": "也；和…一样；不但…而且",
+        "example": "We are classmates as well as friends.",
+        "translation": "我们不仅是同学，也是朋友。",
+        "source": ""
+      },
+      {
+        "phrase": "as one",
+        "meaning": "一致的",
+        "example": "He won accolades as one of America's top test pilots.",
+        "translation": "他作为美国顶级试飞员之一赢得了众多荣誉。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "as soon",
+        "meaning": "◎宁愿…，宁可…",
+        "example": "I'll be back as soon as I can.",
+        "translation": "我会尽快回来。",
+        "source": "《柯林斯英汉双解大词典》"
+      }
+    ],
+    "example": "We are classmates as well as friends.",
+    "exampleTranslation": "我们不仅是同学，也是朋友。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:effort": {
+    "id": "effort",
+    "day": 14,
+    "word": "effort",
+    "phonetic": "/ˈefərt/",
+    "part": "",
+    "meaning": "n. 努力；艰难的尝试；尽力",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "effortless",
+        "容易的；不费力气的"
+      ],
+      [
+        "effortful",
+        "需要努力的；显示努力的；充满努力的"
+      ]
+    ],
+    "phrases": [
+      "in an effort to",
+      "great effort",
+      "make every effort",
+      "spare no effort"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "in an effort to",
+        "meaning": "企图（努力想）；试图要",
+        "example": "Imagine how much time we lose each moment we restrain our authentic selves in an effort to be liked.",
+        "translation": "想象一下，每一刻我们为了被喜欢而约束真实的自己，我们浪费了多少时间。",
+        "source": ""
+      },
+      {
+        "phrase": "great effort",
+        "meaning": "巨大努力",
+        "example": "The Parent Committee have made a great effort to raise some money.",
+        "translation": "家长委员会做了很大努力来筹集一些钱。",
+        "source": ""
+      },
+      {
+        "phrase": "make every effort",
+        "meaning": "尽一切努力",
+        "example": "All tourists should make every effort to honor their hosts and respect local conditions.",
+        "translation": "所有游客都应当尽力尊重东道主，尊重当地习俗。",
+        "source": ""
+      },
+      {
+        "phrase": "spare no effort",
+        "meaning": "不遗余力；抽出；宽容；节省",
+        "example": "We should spare no effort to protect our environment.",
+        "translation": "我们应该不遗余力保护环境。",
+        "source": ""
+      }
+    ],
+    "example": "Imagine how much time we lose each moment we restrain our authentic selves in an effort to be liked.",
+    "exampleTranslation": "想象一下，每一刻我们为了被喜欢而约束真实的自己，我们浪费了多少时间。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:context": {
+    "id": "context",
+    "day": 14,
+    "word": "context",
+    "phonetic": "/ˈkɑntekst/",
+    "part": "",
+    "meaning": "n. 上下文；语境；背景",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "contextual",
+        "上下文的；前后关系的"
+      ],
+      [
+        "contextually",
+        "从上下文；根据上下文"
+      ],
+      [
+        "contexture",
+        "组织，结构；编织（工艺或方式）"
+      ]
+    ],
+    "phrases": [
+      "in the context of",
+      "in this context",
+      "cultural context",
+      "social context"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "in the context of",
+        "meaning": "在…情况下；在…背景下",
+        "example": "This is to consider the halo effect in the context of recruitment.",
+        "translation": "这是在考虑招聘背景下的光环效应。",
+        "source": ""
+      },
+      {
+        "phrase": "in this context",
+        "meaning": "关于这点；由此而论；由于这个原因；在这个背景下",
+        "example": "Logic isn't important AT ALL in this context.",
+        "translation": "在这种情境下，逻辑根本不重要。",
+        "source": ""
+      },
+      {
+        "phrase": "cultural context",
+        "meaning": "文化环境，文化脉络",
+        "example": "The better you understand the cultural context, the more control you can have over your impact.",
+        "translation": "你对文化背景了解得越多，你就越能控制你的影响。",
+        "source": ""
+      },
+      {
+        "phrase": "social context",
+        "meaning": "社会背景；社会环境；社会情境",
+        "example": "Maybe it's flexible and adaptable based on social context.",
+        "translation": "也许它可以根据社会环境灵活调整。",
+        "source": ""
+      }
+    ],
+    "example": "This is to consider the halo effect in the context of recruitment.",
+    "exampleTranslation": "这是在考虑招聘背景下的光环效应。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:brick": {
+    "id": "brick",
+    "day": 14,
+    "word": "brick",
+    "phonetic": "/ˈbrɪk/",
+    "part": "",
+    "meaning": "n. 砖；砖块",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "brickwork",
+        "砌砖"
+      ],
+      [
+        "brickly",
+        "砖块状"
+      ],
+      [
+        "brickie",
+        "砌砖工"
+      ],
+      [
+        "brickbat",
+        "砖块"
+      ],
+      [
+        "bricks",
+        "规则词形"
+      ]
+    ],
+    "phrases": [
+      "brick wall",
+      "red brick",
+      "brick by brick",
+      "clay brick"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "brick wall",
+        "meaning": "砖壁，砖墙",
+        "example": "The car drove smack into a brick wall.",
+        "translation": "汽车嗵的一声撞上了砖墙。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "red brick",
+        "meaning": "红砖",
+        "example": "The evening sun warms the old red brick wall to a radiant glow.",
+        "translation": "傍晚的阳光照暖了那道旧红砖墙，使它熠熠生辉。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "brick by brick",
+        "meaning": "一点一点地砌",
+        "example": "He managed to build himself another career brick by brick.",
+        "translation": "他一砖一瓦成功地为自己创立了另一番事业。",
+        "source": ""
+      },
+      {
+        "phrase": "clay brick",
+        "meaning": "粘土砖；黏土砖",
+        "example": "The state prohibits the damage to farm land for brick-making, and gradually bans the production and use of solid clay brick.",
+        "translation": "国家禁止毁田烧砖，逐步禁止生产和使用实心粘土砖。",
+        "source": ""
+      }
+    ],
+    "example": "The car drove smack into a brick wall.",
+    "exampleTranslation": "汽车嗵的一声撞上了砖墙。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:suffer": {
+    "id": "suffer",
+    "day": 14,
+    "word": "suffer",
+    "phonetic": "/ˈsʌfər/",
+    "part": "",
+    "meaning": "vt. 遭受；蒙受 vi. (因疾病、痛苦、悲伤等) 受苦",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "suffering",
+        "受苦的；患病的"
+      ],
+      [
+        "sufferable",
+        "可忍耐的；可容忍的；可忍受得了的"
+      ],
+      [
+        "sufferer",
+        "患者；受害者"
+      ],
+      [
+        "sufferance",
+        "容许；忍耐；默许"
+      ]
+    ],
+    "phrases": [
+      "suffer from",
+      "suffer for",
+      "suffer loss",
+      "suffer through"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "suffer from",
+        "meaning": "忍受，遭受；患…病；受…之苦",
+        "example": "Dieters suffer from violent mood swings.",
+        "translation": "节食者们经受剧烈的情绪变化的折磨。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "suffer for",
+        "meaning": "因…而遭受",
+        "example": "The Prince sprang away from Mrs. Canty, exclaiming, \"Thou shalt not suffer for me, madam.\"",
+        "translation": "王子从康第大嫂怀里挣脱出去，喊道：“您不要为我受苦，太太。”",
+        "source": ""
+      },
+      {
+        "phrase": "suffer loss",
+        "meaning": "遭受损失",
+        "example": "",
+        "translation": "",
+        "source": ""
+      },
+      {
+        "phrase": "suffer through",
+        "meaning": "挨过；熬过",
+        "example": "Yes, it's completely normal for even the most super-fit running fanatic to suffer through difficult runs.",
+        "translation": "事实上，这是完全正常的，即使是那些超级健康的跑步狂热分子也会经历这样的痛苦。",
+        "source": ""
+      }
+    ],
+    "example": "Dieters suffer from violent mood swings.",
+    "exampleTranslation": "节食者们经受剧烈的情绪变化的折磨。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 3,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:affect": {
+    "id": "affect",
+    "day": 14,
+    "word": "affect",
+    "phonetic": "/əˈfekt/",
+    "part": "",
+    "meaning": "vt. 影响；(疾病) 侵袭；深深打动",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "affected",
+        "受到影响的；做作的；假装的"
+      ],
+      [
+        "affective",
+        "情感的；表达感情的"
+      ],
+      [
+        "affecting",
+        "动人的；感人的"
+      ],
+      [
+        "affectional",
+        "情感上的；爱情的"
+      ],
+      [
+        "affectedly",
+        "假装地；做作地"
+      ],
+      [
+        "affectingly",
+        "令人感动地；令人伤心地"
+      ],
+      [
+        "affection",
+        "喜爱，感情；影响；感染"
+      ],
+      [
+        "affectation",
+        "做作；矫揉造作；假装"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "Ziri was affected.",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:supply": {
+    "id": "supply",
+    "day": 14,
+    "word": "supply",
+    "phonetic": "/səˈplaɪ/",
+    "part": "",
+    "meaning": "n. 供应(量)；补给；[pl.] 补给品 vt. 供应；供给",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "supplying",
+        "供应的"
+      ]
+    ],
+    "phrases": [
+      "power supply",
+      "supply chain",
+      "water supply",
+      "in short supply"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "power supply",
+        "meaning": "电源；电源供应器",
+        "example": "We finally got the new power supply in.",
+        "translation": "我们终于接通了新电源。",
+        "source": ""
+      },
+      {
+        "phrase": "supply chain",
+        "meaning": "供应链；供给链；供需链",
+        "example": "They break up nature's food supply chain.",
+        "translation": "它们破坏了大自然的食物供应链。",
+        "source": ""
+      },
+      {
+        "phrase": "water supply",
+        "meaning": "供水系统；水源",
+        "example": "Poisonous chemicals got into the water supply.",
+        "translation": "有毒的化学药品进入了供水系统。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "in short supply",
+        "meaning": "供应不足；缺乏",
+        "example": "Food is in short supply all over the country.",
+        "translation": "食品在全国各地都供应不足。",
+        "source": "《柯林斯英汉双解大词典》"
+      }
+    ],
+    "example": "We finally got the new power supply in.",
+    "exampleTranslation": "我们终于接通了新电源。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:tap": {
+    "id": "tap",
+    "day": 14,
+    "word": "tap",
+    "phonetic": "/ˈtæp/",
+    "part": "",
+    "meaning": "vi. & vt. 轻叩；轻敲；轻拍 n. 水龙头；轻叩；轻敲",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "tapped",
+        "抽头的；分接的；发接触音的"
+      ],
+      [
+        "tapping",
+        "[冶] 出钢；开孔；出渣；轻敲声"
+      ],
+      [
+        "tapper",
+        "轻敲者；电报键"
+      ]
+    ],
+    "phrases": [
+      "tap water",
+      "tap into",
+      "on the tap",
+      "tap in"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "tap water",
+        "meaning": "自来水；非蒸馏水",
+        "example": "Is the tap water safe to drink?",
+        "translation": "这自来水喝了不会闹病吧？",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "tap into",
+        "meaning": "挖掘；接进",
+        "example": "We will win the contest if we can tap into our creativity.",
+        "translation": "如果我们能够挖掘出我们的创意，我们就能赢得这次比赛。",
+        "source": ""
+      },
+      {
+        "phrase": "on the tap",
+        "meaning": "[英国俚语]在乞讨东西",
+        "example": "Especially when you get home from school or work, or return from any other public places, the first thing you should do is to turn on the tap, pick up the soap and wash your hands completely.",
+        "translation": "尤其是当你从学校或工作场所回到家，或是从其他任何公共场所返回时，首先要做的事就是打开水龙头，拿起肥皂，把双手彻底洗干净。",
+        "source": ""
+      },
+      {
+        "phrase": "tap in",
+        "meaning": "[篮球]托球入篮；[高尔夫]将很短的推击击球入洞；按键输入",
+        "example": "We will win the contest if we can tap into our creativity.",
+        "translation": "如果我们能够挖掘出我们的创意，我们就能赢得这次比赛。",
+        "source": ""
+      }
+    ],
+    "example": "Is the tap water safe to drink?",
+    "exampleTranslation": "这自来水喝了不会闹病吧？",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:revive": {
+    "id": "revive",
+    "day": 14,
+    "word": "revive",
+    "phonetic": "/rɪˈvaɪv/",
+    "part": "",
+    "meaning": "vt. & vi. 复活；(使) 苏醒",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "revived",
+        "复活的，再生的"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "Tom revived Mary.",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:volcano": {
+    "id": "volcano",
+    "day": 14,
+    "word": "volcano",
+    "phonetic": "/vɑˈlkeɪnoʊ/",
+    "part": "",
+    "meaning": "n. 火山",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "volcanology",
+        "火山学"
+      ],
+      [
+        "volcanoes",
+        "火山"
+      ],
+      [
+        "volcanos",
+        "火山"
+      ],
+      [
+        "volcanologist",
+        "火山学家"
+      ]
+    ],
+    "phrases": [
+      "active volcano",
+      "dormant volcano",
+      "extinct volcano"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "active volcano",
+        "meaning": "活火山",
+        "example": "An active volcano may erupt at any time.",
+        "translation": "活火山会随时喷发。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "dormant volcano",
+        "meaning": "休眠火山；睡火山，休火山",
+        "example": "At issue is the TMT's planned location on Mauna Kea, a dormant volcano worshiped by some Hawaiians as the piko that connects the Hawaiian Islands to the heavens.",
+        "translation": "争议的焦点是30米望远镜所在冒纳凯阿火山计划的选址，该休眠火山被一些夏威夷人供奉为脐带，将夏威夷岛屿和天堂连接在一起。",
+        "source": ""
+      },
+      {
+        "phrase": "extinct volcano",
+        "meaning": "死火山",
+        "example": "I picnic by an extinct volcano every week.",
+        "translation": "我每周在一座死火山旁野餐。",
+        "source": ""
+      }
+    ],
+    "example": "An active volcano may erupt at any time.",
+    "exampleTranslation": "活火山会随时喷发。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 3,
+      "phraseCount": 3
+    },
+    "enriched": true
+  },
+  "v9:pipe": {
+    "id": "pipe",
+    "day": 14,
+    "word": "pipe",
+    "phonetic": "/ˈpaɪp/",
+    "part": "",
+    "meaning": "n. 管子；管道",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "piper",
+        "吹笛者；风笛手；管道工；绿鳍鱼；气喘的马"
+      ],
+      [
+        "pipeful",
+        "一斗；一烟斗之量"
+      ]
+    ],
+    "phrases": [
+      "steel pipe",
+      "heat pipe",
+      "pipe in",
+      "welded pipe"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "steel pipe",
+        "meaning": "钢管",
+        "example": "Riser pipe: a four-foot-diameter steel pipe called a riser connects the ship to the borehole.",
+        "translation": "立管：直径四英尺的钢管(称为“立管”)将船和钻孔连接起来。",
+        "source": ""
+      },
+      {
+        "phrase": "heat pipe",
+        "meaning": "热管；热导管",
+        "example": "The heat pipe heat exchanger is a new kind of heat exchanger, which is an excellent device to recover industrial waste heat.",
+        "translation": "热管换热器是一种新型换热器，它是回收工业余热的理想设备。",
+        "source": ""
+      },
+      {
+        "phrase": "pipe in",
+        "meaning": "v. 用电讯设备传送；用管道输入；吹奏管乐器迎入",
+        "example": "Hello, the pipe in my bathroom is leaking.",
+        "translation": "你好，我浴室的水管正在漏水。",
+        "source": ""
+      },
+      {
+        "phrase": "welded pipe",
+        "meaning": "焊管；焊接管；焊制管",
+        "example": "A deformation way from round welded pipe to square one is introduced.",
+        "translation": "介绍了一种由圆形焊管变方形焊管的变形方式。",
+        "source": ""
+      }
+    ],
+    "example": "Riser pipe: a four-foot-diameter steel pipe called a riser connects the ship to the borehole.",
+    "exampleTranslation": "立管：直径四英尺的钢管(称为“立管”)将船和钻孔连接起来。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:hurricane": {
+    "id": "hurricane",
+    "day": 14,
+    "word": "hurricane",
+    "phonetic": "/ˈhɜːrəkeɪn/",
+    "part": "",
+    "meaning": "n. (尤指大西洋的) 飓风",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "hurricanes",
+        "台风"
+      ],
+      [
+        "hurricane-force",
+        "飓风级"
+      ],
+      [
+        "hurricane-proof",
+        "抗飓风"
+      ]
+    ],
+    "phrases": [
+      "hurricane katrina",
+      "hurricane lamp"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "hurricane katrina",
+        "meaning": "卡特里娜飓风",
+        "example": "The city was devastated by Hurricane Katrina in 2005.",
+        "translation": "新奥尔良市在2005年的卡特里娜飓风中受到严重破坏。",
+        "source": ""
+      },
+      {
+        "phrase": "hurricane lamp",
+        "meaning": "n. 防风灯；飓风灯；马灯",
+        "example": "On the table was set a hurricane lamp.",
+        "translation": "桌子上放着一盏防风灯。",
+        "source": ""
+      }
+    ],
+    "example": "The city was devastated by Hurricane Katrina in 2005.",
+    "exampleTranslation": "新奥尔良市在2005年的卡特里娜飓风中受到严重破坏。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 2,
+      "phraseCount": 2
+    },
+    "enriched": true
+  },
+  "v9:whistle": {
+    "id": "whistle",
+    "day": 14,
+    "word": "whistle",
+    "phonetic": "/ˈwɪsəl/",
+    "part": "",
+    "meaning": "vi. 吹口哨；发出笛声 vt. 吹口哨 n. 哨子 (声)；呼啸声",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "whistler",
+        "吹哨的人"
+      ]
+    ],
+    "phrases": [
+      "blow the whistle",
+      "clean as a whistle"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "blow the whistle",
+        "meaning": "告发；揭发",
+        "example": "Companies should protect employees who blow the whistle on dishonest workmates and work practices.",
+        "translation": "公司应该保护那些揭发不诚实的同事和不良工作行为的员工。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "clean as a whistle",
+        "meaning": "擦得净亮",
+        "example": "The kitchen was clean as a whistle.",
+        "translation": "厨房里一尘不染。",
+        "source": "《柯林斯英汉双解大词典》"
+      }
+    ],
+    "example": "Companies should protect employees who blow the whistle on dishonest workmates and work practices.",
+    "exampleTranslation": "公司应该保护那些揭发不诚实的同事和不良工作行为的员工。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 2,
+      "phraseCount": 2
+    },
+    "enriched": true
+  },
+  "v9:calm": {
+    "id": "calm",
+    "day": 14,
+    "word": "calm",
+    "phonetic": "/ˈkɑm/",
+    "part": "",
+    "meaning": "adj. 镇静的；沉着的 vt. 使平静；使镇静",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "calmly",
+        "冷静地；平静地；安静地"
+      ],
+      [
+        "calmness",
+        "冷静，镇静；平静，安宁"
+      ]
+    ],
+    "phrases": [
+      "calm down",
+      "keep calm",
+      "stay calm",
+      "remain calm"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "calm down",
+        "meaning": "平静下来；镇定下来",
+        "example": "Look, calm down! We'll find her.",
+        "translation": "喂，镇静一点！我们会找到她的。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "keep calm",
+        "meaning": "保持冷静",
+        "example": "I kept telling myself to keep calm.",
+        "translation": "我不断叮嘱自己要保持冷静。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "stay calm",
+        "meaning": "保持冷静",
+        "example": "The main thing is to stay calm.",
+        "translation": "最重要的是要保持冷静。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "remain calm",
+        "meaning": "保持冷静，保持镇静；面不改色",
+        "example": "The main thing is to remain calm.",
+        "translation": "最重要的是要保持冷静。",
+        "source": "《牛津词典》"
+      }
+    ],
+    "example": "Look, calm down! We'll find her.",
+    "exampleTranslation": "喂，镇静一点！我们会找到她的。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:first": {
+    "id": "first",
+    "day": 14,
+    "word": "first",
+    "phonetic": "/ˈfɜːrst/",
+    "part": "",
+    "meaning": "aid kit 急救箱",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "firstly",
+        "首先（主要用于列举条目、论点时）；第一"
+      ]
+    ],
+    "phrases": [
+      "first time",
+      "at first",
+      "quality first",
+      "first of all"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "first time",
+        "meaning": "第一次；第一时间",
+        "example": "Is this the first time that you've flown?",
+        "translation": "这是你第一次乘飞机吗？",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "at first",
+        "meaning": "起先，首先；最初",
+        "example": "It was love at first sight.",
+        "translation": "那是一见钟情。",
+        "source": ""
+      },
+      {
+        "phrase": "quality first",
+        "meaning": "质量第一",
+        "example": "We insist on the principle of \"customer first, quality first\".",
+        "translation": "我们坚持“客户至上、质量第一”的原则。",
+        "source": ""
+      },
+      {
+        "phrase": "first of all",
+        "meaning": "adv. 首先",
+        "example": "To achieve success, we should, first of all, have a clear long-term goal in our life.",
+        "translation": "为了取得成功，我们首先应该有一个明确的长期目标。",
+        "source": ""
+      }
+    ],
+    "example": "Is this the first time that you've flown?",
+    "exampleTranslation": "这是你第一次乘飞机吗？",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:crash": {
+    "id": "crash",
+    "day": 14,
+    "word": "crash",
+    "phonetic": "/ˈkræʃ/",
+    "part": "",
+    "meaning": "vt. & vi. 碰撞；撞击 n. 撞车；碰撞",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "crashing",
+        "彻底的；最好的；猛撞的"
+      ],
+      [
+        "crasher",
+        "猛击；破碎机；不速之客"
+      ]
+    ],
+    "phrases": [
+      "car crash",
+      "air crash",
+      "stock market crash",
+      "crash course"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "car crash",
+        "meaning": "车祸；汽车碰撞",
+        "example": "Airbags are designed to soften the impact of a car crash.",
+        "translation": "气囊用来减轻汽车碰撞的冲击力。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "air crash",
+        "meaning": "飞机失事",
+        "example": "Did you hear about the air crash that occurred in South America recently?",
+        "translation": "你听说最近在南美洲发生的空难了吗？",
+        "source": ""
+      },
+      {
+        "phrase": "stock market crash",
+        "meaning": "股市崩盘；股市行情暴跌",
+        "example": "He predicted correctly that there was going to be a stock market crash.",
+        "translation": "他正确地预测到将出现股市崩溃。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "crash course",
+        "meaning": "速成课（等于cram course）",
+        "example": "Diving headfirst into the crash course of starting university, I've quickly tried to get myself up to speed with the financial terms of the modern era to help manage my personal finances.",
+        "translation": "在仓促进入大学生活的过程中，我迅速尝试让自己跟上现代金融知识的步伐，以便管理个人财务。",
+        "source": ""
+      }
+    ],
+    "example": "Airbags are designed to soften the impact of a car crash.",
+    "exampleTranslation": "气囊用来减轻汽车碰撞的冲击力。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:on": {
+    "id": "on",
+    "day": 14,
+    "word": "on",
+    "phonetic": "/ˈɑn/",
+    "part": "",
+    "meaning": "hand 现有 (尤指帮助)",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "onward",
+        "向前的；前进的"
+      ]
+    ],
+    "phrases": [
+      "and so on",
+      "just on",
+      "on and off",
+      "on and on"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "and so on",
+        "meaning": "等等；诸如此类",
+        "example": "We discussed everything—when to go, what to see and so on.",
+        "translation": "我们什么都商量过了—什么时候走、看什么等等。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "just on",
+        "meaning": "将近，差不多",
+        "example": "It's just on your right.",
+        "translation": "它就在你的右手边。",
+        "source": ""
+      },
+      {
+        "phrase": "on and off",
+        "meaning": "断断续续地，不时地",
+        "example": "It rained on and off all day.",
+        "translation": "雨断断续续地下了一整天。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "on and on",
+        "meaning": "继续不停地",
+        "example": "At the dinner table, my father would go on and on, showing off, aggrandizing himself.",
+        "translation": "吃饭时我父亲总是不停地夸耀和吹嘘自己。",
+        "source": "《柯林斯英汉双解大词典》"
+      }
+    ],
+    "example": "We discussed everything—when to go, what to see and so on.",
+    "exampleTranslation": "我们什么都商量过了—什么时候走、看什么等等。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:sweep": {
+    "id": "sweep",
+    "day": 14,
+    "word": "sweep",
+    "phonetic": "/ˈswiːp/",
+    "part": "",
+    "meaning": "vt. & vi. 打扫；清扫",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "sweeping",
+        "彻底的；广泛的；扫荡的"
+      ],
+      [
+        "sweepingly",
+        "扫荡地；彻底地"
+      ],
+      [
+        "sweeper",
+        "清洁工；清扫夫；清扫器"
+      ]
+    ],
+    "phrases": [
+      "sweep the floor",
+      "sweep away",
+      "sweep efficiency",
+      "clean sweep"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "sweep the floor",
+        "meaning": "扫地；清洁地面；清扫地板，拖地板",
+        "example": "Then he helped sweep the floor.",
+        "translation": "那时他帮助扫地。",
+        "source": ""
+      },
+      {
+        "phrase": "sweep away",
+        "meaning": "清除；一扫而空",
+        "example": "Then electric fields generated by the solar wind sweep away the charged particles.",
+        "translation": "然后，太阳风产生的电场将带电粒子一扫而空。",
+        "source": ""
+      },
+      {
+        "phrase": "sweep efficiency",
+        "meaning": "波及系数",
+        "example": "It's known to all that polymer solution can increase sweep efficiency.",
+        "translation": "普遍认为聚合物溶液可有效提高波及效率。",
+        "source": ""
+      },
+      {
+        "phrase": "clean sweep",
+        "meaning": "全胜；快速整理",
+        "example": "The opinion poll suggests a clean sweep for the Democrats.",
+        "translation": "民意测验表明民主党有可能大获全胜。",
+        "source": "《牛津词典》"
+      }
+    ],
+    "example": "Then he helped sweep the floor.",
+    "exampleTranslation": "那时他帮助扫地。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:kit": {
+    "id": "kit",
+    "day": 14,
+    "word": "kit",
+    "phonetic": "/ˈkɪt/",
+    "part": "",
+    "meaning": "n. 成套工具；成套设备",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "kitsch",
+        "媚俗"
+      ],
+      [
+        "kite",
+        "鳶"
+      ],
+      [
+        "kithe",
+        "基特"
+      ],
+      [
+        "kitty",
+        "猫咪"
+      ],
+      [
+        "kits",
+        "规则词形"
+      ]
+    ],
+    "phrases": [
+      "elisa kit",
+      "tool kit",
+      "repair kit",
+      "sewing kit"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "elisa kit",
+        "meaning": "酶联免疫试剂盒（Enzyme Linked Immunosorbent Assay Kit）",
+        "example": "Human anapastic lymphoma kinase, ALK Elisa Kit…",
+        "translation": "人间变性淋巴瘤激酶（ALK）试剂盒；",
+        "source": ""
+      },
+      {
+        "phrase": "tool kit",
+        "meaning": "工具箱",
+        "example": "It should have good light, a place for your books, and your homework \"tool kit\".",
+        "translation": "它应该有良好的光线，有一个放书的地方，和你的家庭作业“工具箱”。",
+        "source": ""
+      },
+      {
+        "phrase": "repair kit",
+        "meaning": "重复工具包；维修工具；工作服",
+        "example": "This product comes with a repair kit.",
+        "translation": "本产品配有修理工具。",
+        "source": ""
+      },
+      {
+        "phrase": "sewing kit",
+        "meaning": "针线包，裁缝用具",
+        "example": "He saw Edna passing with a sewing kit dangling from her arm.",
+        "translation": "他看见埃德娜走过去，胳膊上挂着一只缝纫袋，摇摇晃晃的。",
+        "source": ""
+      }
+    ],
+    "example": "Human anapastic lymphoma kinase, ALK Elisa Kit…",
+    "exampleTranslation": "人间变性淋巴瘤激酶（ALK）试剂盒；",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:strike": {
+    "id": "strike",
+    "day": 14,
+    "word": "strike",
+    "phonetic": "/ˈstraɪk/",
+    "part": "",
+    "meaning": "vi. & vt. 侵袭；突击；击打 n. 罢工；罢课；袭击",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "striker",
+        "罢工者；打击者；[军] 撞针；钟锤；叉鱼的人"
+      ],
+      [
+        "strikebreaker",
+        "[劳经] 破坏罢工者"
+      ],
+      [
+        "strikebreaking",
+        "破坏罢工"
+      ]
+    ],
+    "phrases": [
+      "on strike",
+      "strike in",
+      "air strike",
+      "strike at"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "on strike",
+        "meaning": "罢工，罢工中",
+        "example": "Half the workforce are now (out) on strike.",
+        "translation": "现在有半数职工罢工。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "strike in",
+        "meaning": "插嘴",
+        "example": "Air traffic controllers have begun a three-day strike in a dispute over pay.",
+        "translation": "空中交通管制员在一场薪酬纠纷中开始了为时3天的罢工。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "air strike",
+        "meaning": "空袭",
+        "example": "Tawhidi says the candidate, Abdul Wahid, was wounded in the air strike.",
+        "translation": "塔瓦希蒂说，这位候选人阿布杜尔·瓦希德在空袭中受伤。",
+        "source": ""
+      },
+      {
+        "phrase": "strike at",
+        "meaning": "袭击；攻击；向…打击",
+        "example": "Why did it strike at the end of the 18th century?",
+        "translation": "为什么它会在18世纪末爆发？",
+        "source": ""
+      }
+    ],
+    "example": "Half the workforce are now (out) on strike.",
+    "exampleTranslation": "现在有半数职工罢工。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:wave": {
+    "id": "wave",
+    "day": 14,
+    "word": "wave",
+    "phonetic": "/ˈweɪv/",
+    "part": "",
+    "meaning": "n. 海浪；波浪 vi. & vt. 挥手；招手",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "wavering",
+        "摇摆的；摇幌的"
+      ],
+      [
+        "wavelike",
+        "波状的；波浪般的"
+      ],
+      [
+        "waver",
+        "动摇；踌躇；挥动者"
+      ]
+    ],
+    "phrases": [
+      "shock wave",
+      "tidal wave",
+      "in waves",
+      "heat wave"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "shock wave",
+        "meaning": "冲击波",
+        "example": "A shock wave shoots through your whole system.",
+        "translation": "冲击波会穿透你的整个系统。",
+        "source": ""
+      },
+      {
+        "phrase": "tidal wave",
+        "meaning": "浪潮；海啸；潮汐波",
+        "example": "A tidal wave caused by the earthquake hit the coast causing catastrophic damage.",
+        "translation": "地震引发的海啸袭击了海岸，造成了灾难性的损失。",
+        "source": "《柯林斯英汉双解大词典》"
+      },
+      {
+        "phrase": "in waves",
+        "meaning": "波浪似的，似海浪般接踵而至地",
+        "example": "The challenges came in waves.",
+        "translation": "挑战一波接一波的到来。",
+        "source": ""
+      },
+      {
+        "phrase": "heat wave",
+        "meaning": "热浪；热波",
+        "example": "So if there is a heat wave this summer, it would be best for us, too, to slip on a shirt, use sunscreen and slap on a hat.",
+        "translation": "所以，如果今年夏天有热浪来袭，我们最好也穿上衬衫，涂上防晒霜，戴上帽子。",
+        "source": ""
+      }
+    ],
+    "example": "A shock wave shoots through your whole system.",
+    "exampleTranslation": "冲击波会穿透你的整个系统。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:deliver": {
+    "id": "deliver",
+    "day": 14,
+    "word": "deliver",
+    "phonetic": "/dɪˈlɪvər/",
+    "part": "",
+    "meaning": "vt. & vi. 递送；传达 vt. 发表",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "deliverable",
+        "可以传送的；可交付使用的"
+      ],
+      [
+        "delivery",
+        "[贸易] 交付；分娩；递送"
+      ],
+      [
+        "deliverance",
+        "释放，解救；救助；判决"
+      ],
+      [
+        "deliverer",
+        "拯救者；交付者；投递者"
+      ]
+    ],
+    "phrases": [
+      "deliver the goods",
+      "deliver goods",
+      "deliver a speech",
+      "deliver up"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "deliver the goods",
+        "meaning": "交货；履行诺言",
+        "example": "We'll deliver the goods as soon as we can.",
+        "translation": "我们将尽快交货。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "deliver goods",
+        "meaning": "交货",
+        "example": "We can deliver goods to your door if you like.",
+        "translation": "如果您希望的话，我们可以送货上门。",
+        "source": ""
+      },
+      {
+        "phrase": "deliver a speech",
+        "meaning": "发表演讲；发表讲话",
+        "example": "When it was my turn to deliver a speech, I was so nervous and embarrassed.",
+        "translation": "当轮到我演讲时，我感到非常紧张和尴尬。",
+        "source": ""
+      },
+      {
+        "phrase": "deliver up",
+        "meaning": "交出，放弃",
+        "example": "This platform... is able to deliver up to HD-quality video over the Web at a fraction of the cost.",
+        "translation": "这个平台……以微小的成本在Web上交付HD质量的视频。",
+        "source": ""
+      }
+    ],
+    "example": "We'll deliver the goods as soon as we can.",
+    "exampleTranslation": "我们将尽快交货。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:summary": {
+    "id": "summary",
+    "day": 14,
+    "word": "summary",
+    "phonetic": "/ˈsʌməri/",
+    "part": "",
+    "meaning": "n. 总结；概括；概要",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "summaries",
+        "规则词形"
+      ]
+    ],
+    "phrases": [
+      "in summary",
+      "summary procedure",
+      "summary report",
+      "executive summary"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "in summary",
+        "meaning": "总之；概括起来",
+        "example": "Beginning with an unnecessary, overused phrase such as \"in conclusion,\" \"in summary,\" or \"in closing.\"",
+        "translation": "要避免使用没有必要的、类似“作为结论”、“综上所述”、“最后”这样已经用滥了的短语。",
+        "source": ""
+      },
+      {
+        "phrase": "summary procedure",
+        "meaning": "简易程序；即决裁判程序",
+        "example": "Civil cases in which summary procedure is followed shall be tried by a single judge alone.",
+        "translation": "适用简易程序审理的民事案件，由审判员一人独任审理。",
+        "source": ""
+      },
+      {
+        "phrase": "summary report",
+        "meaning": "汇总报表；概要报表",
+        "example": "I made a summary report for the records.",
+        "translation": "我对记录内容做了简要报告。",
+        "source": ""
+      },
+      {
+        "phrase": "executive summary",
+        "meaning": "执行摘要，概要；行动纲要；经营综合报告",
+        "example": "Presenting a sloppy or confusing executive summary is like going to a loan interview in a dirty old pair of shorts, or even worse.",
+        "translation": "呈递上一份马虎或令人不解的执行概要，就像穿着一条又脏又旧的短裤去面谈贷款事宜，或者甚至更加糟糕。",
+        "source": ""
+      }
+    ],
+    "example": "Beginning with an unnecessary, overused phrase such as \"in conclusion,\" \"in summary,\" or \"in closing.\"",
+    "exampleTranslation": "要避免使用没有必要的、类似“作为结论”、“综上所述”、“最后”这样已经用滥了的短语。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:length": {
+    "id": "length",
+    "day": 14,
+    "word": "length",
+    "phonetic": "/ˈleŋkθ/",
+    "part": "",
+    "meaning": "n. 长；长度",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "long",
+        "长的；过长的；做多头的"
+      ],
+      [
+        "longish",
+        "稍长的；略长的"
+      ],
+      [
+        "longwise",
+        "纵长地"
+      ],
+      [
+        "longness",
+        "长度"
+      ]
+    ],
+    "phrases": [
+      "in length",
+      "at length",
+      "length of time",
+      "total length"
+    ],
+    "phraseExamples": [
+      {
+        "phrase": "in length",
+        "meaning": "长度",
+        "example": "The river is 300 miles in length.",
+        "translation": "这条河长300英里。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "at length",
+        "meaning": "最后，终于；详细地",
+        "example": "'I'm still not sure,' he said at length.",
+        "translation": "“我还是没把握。”他最后说道。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "length of time",
+        "meaning": "持续时间，时限",
+        "example": "He was disgusted at the length of time he had to wait.",
+        "translation": "他非常讨厌要等那么长时间。",
+        "source": "《牛津词典》"
+      },
+      {
+        "phrase": "total length",
+        "meaning": "全长；总长度",
+        "example": "The plane stretches a total length of 54 meters, where experienced scuba divers will eventually be able to venture through the cabin and around the plane's exterior.",
+        "translation": "这架飞机总长54米，经验丰富的水肺潜水者最终将能在机舱内以及飞机外部探险。",
+        "source": ""
+      }
+    ],
+    "example": "The river is 300 miles in length.",
+    "exampleTranslation": "这条河长300英里。",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 4,
+      "phraseCount": 4
+    },
+    "enriched": true
+  },
+  "v9:bury": {
+    "id": "bury",
+    "day": 14,
+    "word": "bury",
+    "phonetic": "/ˈberi/",
+    "part": "",
+    "meaning": "vt. 埋葬；安葬",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "burying",
+        "埋葬的"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:unify": {
+    "id": "unify",
+    "day": 14,
+    "word": "unify",
+    "phonetic": "/ˈjuːnəfaɪ/",
+    "part": "",
+    "meaning": "vi. & vt. 统一；(使) 成一体",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "unifying",
+        "统一"
+      ],
+      [
+        "unifies",
+        "规则词形"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:erupt": {
+    "id": "erupt",
+    "day": 14,
+    "word": "erupt",
+    "phonetic": "/ɪˈrʌpt/",
+    "part": "",
+    "meaning": "vi. & vt. (火山) 爆发；(岩浆、烟等) 喷出",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "eruptive",
+        "暴发的；喷出的；疹的"
+      ],
+      [
+        "eruption",
+        "爆发，喷发；火山灰；出疹"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
+  },
+  "v9:typhoon": {
+    "id": "typhoon",
+    "day": 14,
+    "word": "typhoon",
+    "phonetic": "/taɪˈfuːn/",
+    "part": "",
+    "meaning": "n. 台风",
+    "standardMeaning": "",
+    "segments": [],
+    "mnemonic": "",
+    "logic": "",
+    "derivatives": [
+      [
+        "typhoons",
+        "台风"
+      ],
+      [
+        "typhoonic",
+        "台风性"
+      ]
+    ],
+    "phrases": [],
+    "phraseExamples": [],
+    "example": "",
+    "exampleTranslation": "",
+    "enrichment": {
+      "providers": [
+        "有道词典",
+        "Datamuse 发音回退",
+        "Tatoeba",
+        "Datamuse"
+      ],
+      "needsReview": true,
+      "verifiedExampleCount": 0,
+      "phraseCount": 0
+    },
+    "enriched": true
   }
 }
